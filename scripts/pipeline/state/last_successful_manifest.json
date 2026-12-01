@@ -1,6 +1,6 @@
 {
-  "publishedAt": "2026-11-30T09:23:17Z",
-  "currentRepoSha": "ab9846bcdb78b55fdf424970784c22c326d90717",
+  "publishedAt": "2026-12-01T16:59:04Z",
+  "currentRepoSha": "6e88023103b51253de7dfb20148f98db774c645c",
   "upstream": {
     "cn": {
       "path": "/home/runner/work/ffxiv-material-calculator/ffxiv-material-calculator/upstream/cn",
@@ -8,7 +8,7 @@
     },
     "en": {
       "path": "/home/runner/work/ffxiv-material-calculator/ffxiv-material-calculator/upstream/mixed/en",
-      "sha": "2e3a10255badeeec1d9bd347665b45c6a5b635e9"
+      "sha": "3e155615d0896d4a3a1e63900c6bf93385c68aa6"
     },
     "ja": {
       "path": "/home/runner/work/ffxiv-material-calculator/ffxiv-material-calculator/upstream/jp/csv",
